@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+:root {
+  --font-gujarati: "Noto Sans Gujarati", "Shruti", "Nirmala UI", sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --navy-950: #0a192f;
+  --navy-900: #0f2342;
+  --navy-800: #163059;
+  --teal-700: #0f766e;
+  --teal-600: #0d9488;
+  --saffron-600: #d97706;
+  --saffron-500: #f59e0b;
+  --paper-bg: #f8fafc;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--paper-bg);
+  color: #0f172a;
+  font-family: var(--font-gujarati), var(--font-sans), system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Clean Gujarati-friendly typography for migrated Blogger HTML content */
+.migrated-prose {
+  font-size: 1.03rem;
+  line-height: 1.85;
+  color: #1e293b;
+  overflow-wrap: anywhere;
+}
+
+.migrated-prose p,
+.migrated-prose div {
+  margin-bottom: 0.75rem;
+}
+
+.migrated-prose a {
+  color: #0f766e;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(15, 118, 110, 0.35);
+  text-underline-offset: 3px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+.migrated-prose a:hover {
+  color: #0f2342;
+  text-decoration-color: #0f2342;
+}
+
+.migrated-prose img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  border: 1px solid #e2e8f0;
+  margin: 1rem 0;
+}
+
+.migrated-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.25rem 0;
+  font-size: 0.94rem;
+  display: block;
+  overflow-x: auto;
+}
+
+.migrated-prose th,
+.migrated-prose td {
+  border: 1px solid #cbd5e1;
+  padding: 0.6rem 0.85rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.migrated-prose th {
+  background-color: #f1f5f9;
+  color: #0f2342;
+  font-weight: 700;
+}
+
+.migrated-prose tr:nth-child(even) td {
+  background-color: #f8fafc;
+}
+
+.migrated-prose ul,
+.migrated-prose ol {
+  padding-left: 1.5rem;
+  margin: 0.75rem 0;
+}
+
+.migrated-prose li {
+  margin-bottom: 0.4rem;
+}
+
+.migrated-prose iframe {
+  max-width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid #e2e8f0;
+  margin: 1rem 0;
+}
+
+@media print {
+  header,
+  nav,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .print-container {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}

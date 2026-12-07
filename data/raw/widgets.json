@@ -1,0 +1,1515 @@
+[
+  {
+    "type": "Navbar",
+    "id": "Navbar1",
+    "title": "",
+    "linksCount": 0,
+    "links": [],
+    "imgs": [],
+    "snippet": "Navbar' data-version='1' id='Navbar1'>"
+  },
+  {
+    "type": "Header",
+    "id": "Header1",
+    "title": "",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "https://atuljadav.blogspot.com/",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/a/AVvXsEguOyJzaSJMNUBqOeE1TWsI7OMM-hG0Qu-OA1mSxDUgSZq4qGajMOR_8QzjAq_UmKO8V5Fs30mzYszpl21iMSeUNOZmCw7ik07nO0hsuD96R0UQzdkrRRZc8S3mizmxABCQ4MokyE_rdlS9lUe752mc_UImqMFIu4HlOhD-St3qO5sghBmB2ESp1ztXIpCF=s960"
+    ],
+    "snippet": "Header' data-version='1' id='Header1'> Mo- 9879040225"
+  },
+  {
+    "type": "PageList",
+    "id": "PageList1",
+    "title": "",
+    "linksCount": 78,
+    "links": [
+      {
+        "href": "https://atuljadav.blogspot.com/",
+        "text": "Home"
+      },
+      {
+        "href": "http://tourgujarat.wordpress.com/",
+        "text": "ગુજરાતના-જોવાલાયક સ્થળો"
+      },
+      {
+        "href": "https://play.google.com/store/apps",
+        "text": "Android App."
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/blog-page_43.html",
+        "text": "ગુજરાત ગૌરવ"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/blog-page_6.html",
+        "text": "શાળા ઉપયોગી ફાઈલ"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/blog-page_16.html",
+        "text": "મારી શાળા"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/photo-galary.html",
+        "text": "Photo Galary"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/blog-page_49.html",
+        "text": "શૈક્ષણિક બ્લોગ"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/normal-0-false-false-false-en-us-x-none_15.html",
+        "text": "ઉપયોગી ૮૦ વેબસાઈટૉ"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/normal-0-false-false-false-en-us-x-none_97.html",
+        "text": "BEST VIDEO"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/normal-0-false-false-false-en-us-x-none_81.html",
+        "text": "Science Video"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/normal-0-false-false-false-en-us-x-none_84.html",
+        "text": "Maths Video"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/blog-page_65.html",
+        "text": "પુસ્તકો ડાઉનલોડ કરો"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/smdc.html",
+        "text": "S.M.D.C"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/blog-page_80.html",
+        "text": "માધ્યમિક વિભાગ"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/excel-sheets.html",
+        "text": "Excel Sheets"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/normal-0-false-false-false-en-us-x-none_3.html",
+        "text": "News Papers"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/normal-0-false-false-false-en-us-x-none.html",
+        "text": "ગુજરાતી વેબ-જગત"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/blog-page_3.html",
+        "text": "Presentation"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/blog-page.html",
+        "text": "ઘરેલુ ઉપચારો"
+      },
+      {
+        "href": "http://4essay.blogspot.in/",
+        "text": "English Esaay"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/blog-page_10.html",
+        "text": "કચ્છ કોર્નર"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/blog-page_12.html",
+        "text": "પ્રાર્થના ગીત MP3"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/blog-page_25.html",
+        "text": "આરોગ્ય પુસ્તકો"
+      },
+      {
+        "href": "http://atuljadav.blogspot.com/p/blog-page_26.html",
+        "text": "ગુજરાતી ઇંડિક શ્રુતિ ડાઉનલોડ"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/blog-page_78.html",
+        "text": "જાહેર રજાઓ - 25 to 20"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/blog-page_36.html",
+        "text": "ગણિત ગમ્મત"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/2000.html",
+        "text": "ગુજરાત તિજોરી નિયમ-2000"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/safaar.html",
+        "text": "સફારી"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/blog-page_70.html",
+        "text": "સરકારી માધ્યમિક શિક્ષકો માટેની શ્રેયાન યાદી -"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/blog-page_67.html",
+        "text": "રજા અંગેના પરિપત્રો"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/badh.html",
+        "text": "ફિક્સ પે -બધા જી.આર"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/tada.html",
+        "text": "TA/DA માર્ગદર્શન"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/blog-page_28.html",
+        "text": "ગુજ-અંગ્રેજી વહીવટી ડીક્ષનરી"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/blog-page_37.html",
+        "text": "આચાર્યની ફરજો"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/blog-page_14.html",
+        "text": "શિક્ષકની ફરજો"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/blog-page_59.html",
+        "text": "પટાવાળા ની ફરજો"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/blog-page_63.html",
+        "text": "ક્લાર્ક ની ફરજો"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/blog-page_73.html",
+        "text": "ધો.૯ થી ૧૨ તાસ ફાળવણી"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/200-wow-teaching-ideas.html",
+        "text": "નાણા વિભાગના ઠરાવો"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/blog-page_77.html",
+        "text": "પેન્શન-NPS માર્ગદર્શન"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/blog-page_45.html",
+        "text": "શાળા સિદ્ધી માર્ગદર્શિકા"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/gpsc.html",
+        "text": "શિક્ષણ ખાતાકીય પરીક્ષા"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/blog-page_22.html",
+        "text": "કોરા ફોર્મ"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/result-software.html",
+        "text": "Software"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/e-gr.html",
+        "text": "E-GR (mahesh Sangani)"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/cbsc-books.html",
+        "text": "CBSC textbooks"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/blog-page_53.html",
+        "text": "રમત ગમત મેદાન માપ-આકૃતિ"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/blog-page_29.html",
+        "text": "બ્લોગ વિડિયો"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/p/ltc.html",
+        "text": "LTC"
+      }
+    ],
+    "imgs": [],
+    "snippet": "PageList' data-version='1' id='PageList1'> Home ગુજરાતના-જોવાલાયક સ્થળો Android App. ગુજરાત ગૌરવ શાળા ઉપયોગી ફાઈલ મારી શાળા Photo Galary શૈક્ષણિક બ્લોગ ઉપયોગી ૮૦ વેબસાઈટૉ BEST VIDEO Science Video Maths Video પુસ્તકો ડાઉનલોડ કરો S.M.D.C માધ્યમિક વિભાગ"
+  },
+  {
+    "type": "HTML",
+    "id": "HTML1",
+    "title": "ચાલતી પટ્ટી",
+    "linksCount": 0,
+    "links": [],
+    "imgs": [],
+    "snippet": "HTML' data-version='1' id='HTML1'> ચાલતી પટ્ટી ઉજવીએ આઝાદીનો અમૃત મહોત્સવ........... શિક્ષક કભી સાધારણ નહિ હોતા,નિર્માણ ઔર પ્રલય ઉસકી ગોદમે પલતે હૈ -"
+  },
+  {
+    "type": "Blog",
+    "id": "Blog1",
+    "title": "Nov 5, 2026",
+    "linksCount": 45,
+    "links": [
+      {
+        "href": "https://script.google.com/macros/s/AKfycbziHxyiE6k1mdh_2AjeGfqx1cM0jePlVivgG8ZoGMNwGNtmLAPwYQEJZAOu3lPrIeWmow/exec",
+        "text": " ધોરણ 9 થી 12 ના પરિણામ માટેના સોફ્ટવેરની લિન્ક (જીતુભાઈ ગોઝારીયા)"
+      },
+      {
+        "href": "https://docs.google.com/spreadsheets/d/1RKAiUxnlvdYK7hkoGhOF2cF3rQBuKcIM/edit?usp=sharing&ouid=113084858478549721717&rtpof=true&sd=true",
+        "text": "ધોરણ-10 પરિણામ 26-27 સૉફ્ટવેર વોકેશનલ 8 વિષયો સાથે. ( વિમલભાઈ વેકરીયા-મોરબી)"
+      },
+      {
+        "href": "https://www.youtube.com/watch?v=frO32pvfVaI",
+        "text": "વિધાર્થીઓના ફોટા અને સહી ઓટો -રિસાઇઝર કરવા અહી ક્લિક કરો "
+      },
+      {
+        "href": "https://www.youtube.com/@EduCarePatel/videos",
+        "text": "શ્રી જીતુભાઈ ગોઝારીયા ની યુ-ટ્યુબ ચેનલ કે જેમાં અનેક શૈક્ષણિક એક્સેલ શીટો  અને સૉફ્ટવેર મળી રહેશે. "
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2026/11/9-12.html",
+        "text": "10:54 AM"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2026/11/9-12.html#comment-form",
+        "text": "No comments:"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/4768813216297531117?https=true&target=email",
+        "text": "Email This"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/4768813216297531117?https=true&target=blog",
+        "text": "BlogThis!"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/4768813216297531117?https=true&target=twitter",
+        "text": "Share to X"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/4768813216297531117?https=true&target=facebook",
+        "text": "Share to Facebook"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/4768813216297531117?https=true&target=pinterest",
+        "text": "Share to Pinterest"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2026/06/blog-post_255.html",
+        "text": "સતનામ પટેલ"
+      },
+      {
+        "href": "https://aratt.ai/@eduexls/35",
+        "text": "અહી ક્લિક કરો "
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1hx70MXCqVB8yFC2RQReIGJef3YrkwndT?usp=sharing",
+        "text": "ધોરણ 9/10/11/12 સામાન્ય તેમજ વોકેશનલ ના પરિણામ માટે અહી ક્લિક કરો વર્ષ: 26-27 ( સતનામ પટેલ )"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2026/06/blog-post_255.html",
+        "text": "5:50 AM"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2026/06/blog-post_255.html#comment-form",
+        "text": "No comments:"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/8269244373843775139?https=true&target=email",
+        "text": "Email This"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/8269244373843775139?https=true&target=blog",
+        "text": "BlogThis!"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/8269244373843775139?https=true&target=twitter",
+        "text": "Share to X"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/8269244373843775139?https=true&target=facebook",
+        "text": "Share to Facebook"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/8269244373843775139?https=true&target=pinterest",
+        "text": "Share to Pinterest"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2026/06/blog-post_16.html",
+        "text": "ઓફિસ બંધુ મેગેઝીન"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1UdhnxqReVOGHvIg7P9mLaeEEpJLjWfNh/view?usp=drivesdk",
+        "text": ""
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2026/06/blog-post_16.html",
+        "text": "5:34 AM"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2026/06/blog-post_16.html#comment-form",
+        "text": "No comments:"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/4136672953068403914?https=true&target=email",
+        "text": "Email This"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/4136672953068403914?https=true&target=blog",
+        "text": "BlogThis!"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/4136672953068403914?https=true&target=twitter",
+        "text": "Share to X"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/4136672953068403914?https=true&target=facebook",
+        "text": "Share to Facebook"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/4136672953068403914?https=true&target=pinterest",
+        "text": "Share to Pinterest"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2026/06/26-27.html",
+        "text": "શાળાકીય પ્રવૃતિ કેલેન્ડર : 26-27"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1jFNCCAorfFVVvNqLnu1cWKE2DBuW-1RV?usp=sharing",
+        "text": " શાળાકીય પ્રવૃતિ કેલેન્ડર  : 26-27 નું મેળવવા અહી ક્લિક કરો "
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2026/06/26-27.html",
+        "text": "5:23 AM"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2026/06/26-27.html#comment-form",
+        "text": "No comments:"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/3015907427350478035?https=true&target=email",
+        "text": "Email This"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/3015907427350478035?https=true&target=blog",
+        "text": "BlogThis!"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/3015907427350478035?https=true&target=twitter",
+        "text": "Share to X"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/3015907427350478035?https=true&target=facebook",
+        "text": "Share to Facebook"
+      },
+      {
+        "href": "https://www.blogger.com/share-post/1433393626284773444/3015907427350478035?https=true&target=pinterest",
+        "text": "Share to Pinterest"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2026/06/blog-post.html",
+        "text": "પાઠ્યપુસ્તકો - વોકેશનલ અને રેગ્યુલર"
+      },
+      {
+        "href": "https://samagrashiksha.ssagujarat.org/en/Vocational%20Std.9%20to%20Std.12",
+        "text": "અંગ્રેજી મીડિયમ માટે અહી ક્લિક કરો"
+      },
+      {
+        "href": "https://samagrashiksha.ssagujarat.org/gu/Vocational%20Std.9%20to%20Std.12",
+        "text": "ગુજરાતી મીડિયમ માટે અહી ક્લિક કરો "
+      },
+      {
+        "href": "https://drive.google.com/file/d/1T2kGwNXcVb_k4BFwcnVJ9zEynN7wdSbK/view?usp=sharing",
+        "text": "ધોરણ : 1 થી 12 ના પાઠ્યપુસ્તકો મેળવવા અહી ક્લિક કરો "
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2026/06/blog-post.html",
+        "text": "5:17 AM"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2026/06/blog-post.html#comment-form",
+        "text": "No comments:"
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcTN3Qh-2sTMn-RwCwYVOqwEh9jkQ_I6LgM1BAxLthrwSa9WXId8hOyYKiqbwqWMRfkeu8Yyt0XK46HrRQTCKU5RciddR6U9LBwMsSjCCX-RyHUmxRh4I5aRYpMO8GYxX6IdkPQZ9SumxgYr-1XZptkCldObUyid4AAKerL8X4oWLplkBHgkBUUpF3nHYr/s320/WhatsApp%20Image%202026-06-15%20at%204.59.26%20PM.jpeg"
+    ],
+    "snippet": "Blog' data-version='1' id='Blog1'> Nov 5, 2026  ધોરણ 9 થી 12 ના પરિણામ માટેના સોફ્ટવેરની લિન્ક (જીતુભાઈ ગોઝારીયા) ધોરણ-10 પરિણામ 26-27 સૉફ્ટવેર વોકેશનલ 8 વિષયો સાથે. ( વિમલભાઈ વેકરીયા-મોરબી) વિધાર્થીઓના ફોટા અને સહી ઓટો -રિસાઇઝર કરવા અહી ક્લિક કરો  શ"
+  },
+  {
+    "type": "HTML",
+    "id": "HTML7",
+    "title": "currunt time",
+    "linksCount": 0,
+    "links": [],
+    "imgs": [],
+    "snippet": "HTML' data-version='1' id='HTML7'> currunt time"
+  },
+  {
+    "type": "Image",
+    "id": "Image11",
+    "title": "જીવન શિક્ષણ",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "https://gcert.gujarat.gov.in/gcert/cells/cells.htm",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/a/AVvXsEj3u8jlZl7IIjXQJXjDX0t_KCG3-FikZyRMkjVt_ETGaCwGW4TeSDB80oZky4XSC6EdWzUPYadmIDr-nNmaekPeFMQrGE4p_KEX0fOjgWhFhRIxvipJqqP6vJBGkQw_pfn1v1CL7rJ-v78hwQdGQx6CpBgI_SY_5_rReAOeVEEVnITqkluR6F-NdnduBilP=s190"
+    ],
+    "snippet": "Image' data-version='1' id='Image11'> જીવન શિક્ષણ"
+  },
+  {
+    "type": "Image",
+    "id": "Image2",
+    "title": "જિલ્લાનો પરિચય",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://kutchdp.gujarat.gov.in/kutch/",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5gYZLwaNPO1gMAOicT0YlbenAFqGnUXrl7gz3OG0BQskF16t5d_kd4ztnMA5giRBMRWUAeiI6MTjIVmHkYqRc9EBBHN4f_nAXhLld7yMF39-GaxyzzV_PpDo6GP2U4XrEbv9Dr4L7m2CS/s1600/kutch.jpg"
+    ],
+    "snippet": "Image' data-version='1' id='Image2'> જિલ્લાનો પરિચય"
+  },
+  {
+    "type": "Image",
+    "id": "Image1",
+    "title": "Meet Me On",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "https://www.facebook.com/atul.jadav.3?fref=ts&ref=br_tf",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglW2FxQKgUwviwJnTuB1DJLyULGmFUUyo5ybL3yxrKvCY3NG9SeZ7lXz5VnQiUQmlRUKRaFT9c8gs7U-FPOCCAxCgphGimgRVyyNE3JTLAdZGKC6aqyt6OZg6Bf8pGokziTXohyphenhyphenwK__JpX/s1600/facebook.jpg"
+    ],
+    "snippet": "Image' data-version='1' id='Image1'> Meet Me On"
+  },
+  {
+    "type": "Image",
+    "id": "Image15",
+    "title": "SSA Gujarat",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://www.ssagujarat.org/",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgVSEVDR1CNnUAuP0nsjPqYwB4q3bA9mQ2A2VJC6tl1AeRtzqf5MuoFBZCIywzRHzvZH1i97ecFk6E_A9Pu9Yv6UnVbVsm8MeQgYCnTdTtxe6vwi7eOsFNZ2dQrqCPAiuV5OrgnfbpfKOC/s1600/ssa.jpg"
+    ],
+    "snippet": "Image' data-version='1' id='Image15'> SSA Gujarat"
+  },
+  {
+    "type": "Image",
+    "id": "Image18",
+    "title": "Digilocker",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "https://digitallocker.gov.in/",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEic29XS10Wkhc03qupQj_VhEQvjtu7715azuR6g4S_xrw55WMiY8VHWDYg6uc8jfbdj7Kgi54CG6rBc8wxYQyByoI2gssRXlAXLXjHxVo-W2-8Q4UIgF6zViz0cZGNaY8tpQp4aV_0MLUH_/s1600/DigitalLocker.png"
+    ],
+    "snippet": "Image' data-version='1' id='Image18'> Digilocker"
+  },
+  {
+    "type": "Image",
+    "id": "Image33",
+    "title": "એક્સેલ શીટ્ના તૈયાર નમુના",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://www.vertex42.com/",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj24wR1nJPXlr7WZ7wit6ljAhBhHVKISPi9xK9asXvIV0kgfvNMgs0Jo7-tbafcDdLvJrC1Y26haAmoIrOTbNKNAI4qX0IGgKs3R7ZsYOoxjyAxH49wV5mz6ge9kINlRA2Zf36PMts_2l95/s1600-r/excel.jpg"
+    ],
+    "snippet": "Image' data-version='1' id='Image33'> એક્સેલ શીટ્ના તૈયાર નમુના"
+  },
+  {
+    "type": "Image",
+    "id": "Image34",
+    "title": "ઓનલાઇન ફાઇલ કન્વર્ટર",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://www.online-convert.com/",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-ix1kEd8eo6k6Q0xe9PhkaMyS48nwBw6iAvK09O6lhvDNo9CuDFy8WUD_3ztdtP6ghxe_NZVjxAma8fkt9Id-uJKM5HgDw8O6haF2iZRQheMLOJHqqITIq6fWk4LtGC25OoYGIcFrJHXy/s1600-r/online+file+convertor.jpg"
+    ],
+    "snippet": "Image' data-version='1' id='Image34'> ઓનલાઇન ફાઇલ કન્વર્ટર"
+  },
+  {
+    "type": "Image",
+    "id": "Image19",
+    "title": "India Results.com",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://www.indiaresults.com",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj93qlyF_LpWYFliXnDHF8gGkiTFL-R485hkaE5cNQXtBw4msVYAuZWfpos4fmzIdGX6z94xw59F2nO7ptTQPA5ugMoFmsYY2P75_ct9bgvVx9HlKbg8KoyXSO_xsi2rWhIKBhgP6TLExDK/s172/india+results.png"
+    ],
+    "snippet": "Image' data-version='1' id='Image19'> India Results.com"
+  },
+  {
+    "type": "Image",
+    "id": "Image31",
+    "title": "શૈક્ષણિક ગેમ",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://www.sheppardsoftware.com/",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilqAW8tawOcnm3UnWjgJ9EMsJEaQjjOqOiuGRsto031tJXYB7vdXTyrRh7OpXrw5jKyMPO9ZjXmhfjvVR5CtQm2Rvjv_rwyTVy1WRAkkzaGuTlNpCs1cyGBcoWPqdx6TOsuz1mPX_uaXzj/s1600-r/edu+games.jpg"
+    ],
+    "snippet": "Image' data-version='1' id='Image31'> શૈક્ષણિક ગેમ"
+  },
+  {
+    "type": "Image",
+    "id": "Image32",
+    "title": "BSNL નુ બીલ ભરો",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://portal2.bsnl.in/myportal/cfa.do",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5MqrV-5lC51UR5KalAhhhOJ5zPKqJMoySquY_iDHXvETA7sZ4b7_lkILwoKriS_FGiM_DR51MDiSgpEytZuAtAf2EDpWCq_YZcaBpKOhGgnvF-3a1HeMEGP1L0Oe-L29p5fjNWE_ieFCD/s1600-r/bsnl.jpg"
+    ],
+    "snippet": "Image' data-version='1' id='Image32'> BSNL નુ બીલ ભરો"
+  },
+  {
+    "type": "Image",
+    "id": "Image26",
+    "title": "ઇન્કમ ટેક્ષ",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://www.incometaxindia.gov.in/Pages/default.aspx",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwzhav3N00fq0Dkn84r6kbTfPF8tGSenQnAeUcTpP8C3oYL6d982fiC8LMVGGYKLhMxg-AeDyocm_NQNPSsKCq6NYBF_-aZthXvNr1w9V1ZFI7wIjWKrdlpH86jJwCAnydaVA_GMKKkEd9/s1600-r/LOGO+IT.jpg"
+    ],
+    "snippet": "Image' data-version='1' id='Image26'> ઇન્કમ ટેક્ષ"
+  },
+  {
+    "type": "Image",
+    "id": "Image25",
+    "title": "ગુગલ મેપ",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "https://www.google.co.in/maps/@22.4074944,70.7728878,12z",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpzh4xWmZEJo1iZZInZmSzNacqtjdsO8eCSKmQ8CfmGwETH4xHkBKPNaD0YDeG9AAKT9W761bPzo7pspen8jZrqLRHaat_hjalFMCjnoSCugscrvrMNj-hYgLks0e0orpuSpIZderQ4ca1/s1600/google+map.jpg"
+    ],
+    "snippet": "Image' data-version='1' id='Image25'> ગુગલ મેપ"
+  },
+  {
+    "type": "Image",
+    "id": "Image24",
+    "title": "સર્ચ એંન્જિન",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "//www.google.com",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEif9edCfeGE9u2RTHesMUev0BIEYAqkW_6h2vVFXIWBqsQgM12kfPJIrEnD8RI9pgM8E4fwajBvp-qUM2fRV8v6yCaPyZXIhu3XtFEmvHqsENbxdrOFcnhPFPqOQDaS92fi3yQ-hvST8Mtg/s1600/google.jpg"
+    ],
+    "snippet": "Image' data-version='1' id='Image24'> સર્ચ એંન્જિન"
+  },
+  {
+    "type": "Image",
+    "id": "Image23",
+    "title": "વિડીયો જુઓ",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "//www.youtube.com",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirZJ-Sx_Nqi6UnZyo78-Mo77yrUhwdQgIIkg_OOl_ZvaKn3nJhW9PrXgwm2zn6ic04vkm1opUZXFBQr3GJjhxvz6i3tvmbpBDZQlPq2tUKtmuaoVPxCtiinmjWZ5AuCsSDigFFliU3xtdd/s1600/you%252Btube.png"
+    ],
+    "snippet": "Image' data-version='1' id='Image23'> વિડીયો જુઓ"
+  },
+  {
+    "type": "Image",
+    "id": "Image20",
+    "title": "ગુજરાત સમાચાર ટીવી",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://gstv.in/",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy__7VwtOj7ZqdvWGAGBAKTAzmO6ZsnWoNwv8bzjrF6K_u02lwdmtriuql1zGzF8vJpx5UQ-zyZgWW1mntoehpcbNXbNVZFIWO3KzojLWV3M5fSfm2vcVUyBYXXWJPIesrZGuUlShwJND2/s1600/gstv.jpg"
+    ],
+    "snippet": "Image' data-version='1' id='Image20'> ગુજરાત સમાચાર ટીવી"
+  },
+  {
+    "type": "LinkList",
+    "id": "LinkList2",
+    "title": "Useful Websites",
+    "linksCount": 17,
+    "links": [
+      {
+        "href": "https://drive.google.com/file/d/1GKWKeKSaoluYCka3_HMRtpFO170ItHq9/view?usp=sharing",
+        "text": "CCC પ્રેક્ટીકલ વિડીયો -૧"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1DoyIpBFCLAl0kPH2UH78OVG9kc17mO0O/view?usp=sharing",
+        "text": "શૈક્ષણિક નિયમ સંગ્રહ-શિક્ષણ પંચ"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1issPZDR3432UeqJZKxPZKDHFbgrw5imj?usp=sharing",
+        "text": "કચેરી દફતર જાળવણી-વર્ગીકરણ"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1oOF017oSTifRGPJQc92jN3qsxqxByPCy/view?usp=sharing",
+        "text": "POCSO વિષે જાણો"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1q-8qqpYMHosNMoSptVjgFGbRJLSnX-RX/view?usp=sharing",
+        "text": "Professional Careers After 10th/12th"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1mlosCI-poHGkyMEfq4jQ74GiYIgHUTpB?usp=sharing",
+        "text": "ગણિત-વિજ્ઞાન મંડળ"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1Bt20epdWOxs_cWIaI2Xa4MoE7X7chngF/view?usp=sharing",
+        "text": "વન્યજીવ પ્રશ્નબેન્ક"
+      },
+      {
+        "href": "https://gcert.gujarat.gov.in/gcert/PreviewPage.aspx?id=983",
+        "text": "દિન વિશેષ"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1nRFq_MUvqjhuFa_a-cHXnGGpbA5DUVW7/view?usp=sharing",
+        "text": "દેશી રમતો"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1qqvSNqBmBc7hcG0aNd5xt3t0Qo0HGrtO?usp=sharing",
+        "text": "ઉચ્ચક નાણાકીય સહાય"
+      },
+      {
+        "href": "https://www.blogger.com/blog/page/edit/1433393626284773444/1543794690196737330",
+        "text": "સુવિચાર"
+      },
+      {
+        "href": "https://puran1982.wordpress.com/wp-content/uploads/2013/02/lokgeet-pothi-new.pdf",
+        "text": "લોકગીત"
+      },
+      {
+        "href": "http://puran1982.files.wordpress.com/2013/02/shaurya-geet-new.pdf",
+        "text": "શૌર્ય ગીત"
+      },
+      {
+        "href": "https://www.youtube.com/playlist?list=PL9vL8QnJ37pLZoSSkMwcUGWQ1mSZ7ndv0",
+        "text": "સંસ્કૃત શીખો ઓનલાઈન"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1QZMBHn14FRD2zZwY6ay4jZq-3Hb1d1_e/view?usp=sharing",
+        "text": "ખાતાકીય તપાસ માર્ગદર્શિકા 2020"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1PwNgqlOpF3DEotNSgnMBt0eAuDS7VPGT/view?usp=sharing",
+        "text": "પગાર ચકાસણી માર્ગદર્શિકા"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1m01T0I5Atsj06dALVJYq1PeeVGNHD6Jp?usp=sharing",
+        "text": "યોગા બુક્સ"
+      }
+    ],
+    "imgs": [],
+    "snippet": "LinkList' data-version='1' id='LinkList2'> Useful Websites CCC પ્રેક્ટીકલ વિડીયો -૧ શૈક્ષણિક નિયમ સંગ્રહ-શિક્ષણ પંચ કચેરી દફતર જાળવણી-વર્ગીકરણ POCSO વિષે જાણો Professional Careers After 10th/12th ગણિત-વિજ્ઞાન મંડળ વન્યજીવ પ્રશ્નબેન્ક દિન વિશેષ દેશી ર"
+  },
+  {
+    "type": "Image",
+    "id": "Image16",
+    "title": "સાયન્સ ટોયઝ",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://www.arvindguptatoys.com/toys.html",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUevSoQXW6vWvMXrK9ShTd6k7Q2Wq1aAstjYMuPSiVFlPNfR5e_9roRizi4VHIegzpLEfzqa1GmJbZ2ktUC06VpSZQ5JUQaJLPzP6sjhgnK5AjO4GVyvnrMRoG85xxsbIe1BiFMIk08IlA/s1600/toys.jpg"
+    ],
+    "snippet": "Image' data-version='1' id='Image16'> સાયન્સ ટોયઝ"
+  },
+  {
+    "type": "Image",
+    "id": "Image3",
+    "title": "E-Book",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://puran1982.files.wordpress.com/2013/02/saral_rogopchar_11.pdf",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgt1cWSJ7ghTRihT-xgKBKi1xSDNqSc6p9cYcTYln-uMSPLJIRXCJjFjxyfmrkJsGBX20YhgXCYviYoMGWL02BXlQyIleqDUjMdRrPKfgTsr-c0KniFIGUAmzz5Y_0pC6R7UtZAvo8CRpjm/s1600/Slide32.JPG"
+    ],
+    "snippet": "Image' data-version='1' id='Image3'> E-Book"
+  },
+  {
+    "type": "Image",
+    "id": "Image14",
+    "title": "Download",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://gujarat-education.gov.in/textbook/textbook/index.htm",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5kzxkdv1c_E4-IeNnENT87mh9dViQtBstUgcjK7O4kMPVVaqf_69LEv60kL3jKZ20BuuMO_0oFyOWgZgvaRHgF-zDOMkg3ssA_s4WI0sSs9VV9REwCxHw6xKdKQW0TwoMJKeZ1FiKkYmK/s1600/Slide8.JPG"
+    ],
+    "snippet": "Image' data-version='1' id='Image14'> Download"
+  },
+  {
+    "type": "Image",
+    "id": "Image13",
+    "title": "Collection",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://puran1982.files.wordpress.com/2013/01/e0aaa6e0ab87e0aab6e0aaade0aa95e0ab8de0aaa4e0aabfe0aa97e0ab80e0aaa4.pdf",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOeb_LACLLc_zZJEllm-oV6fghcvrjBqnHjw061aaXkh0PkpgvKTT763oD8dv4uXUnDuRmlm_cuxwDP0EP6hiAKfuYoJ5KSn3n8fvf3KZ50URDN0kS_QSIwDe3WMuWEwd7hpr91-LlQQQI/s1600/Slide34.JPG"
+    ],
+    "snippet": "Image' data-version='1' id='Image13'> Collection"
+  },
+  {
+    "type": "Image",
+    "id": "Image12",
+    "title": "E-Magazine",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "https://gujaratinformation.net/publication?publicationtype=3",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigWbBXwbfXCq7QyRvGjf-Gp10nuZz-rvrWBYqoREz5UNbQ-NjOp9NnxfD584xvQU_deS2C6AoSgNCLMUS3gNtzaGntzldpvPsHjUCJCWM_G9cYUBrChDxEE9zm3N9nJjvGCoboz5V_VSev/s1600/Slide27.JPG"
+    ],
+    "snippet": "Image' data-version='1' id='Image12'> E-Magazine"
+  },
+  {
+    "type": "Image",
+    "id": "Image9",
+    "title": "Collection",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://puran1982.files.wordpress.com/2013/02/suvichar-pothi1.pdf",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnjNRF4R0m7FmdudR2EA0aiz37Sa52I1APtUbyLbWi51pgpSzvIv3lci1zSLt0WlkDfMzcL_7X7gtoHNJTPmBA_2Iz25a5Kgj90Fkuci5U9U4PWeaDParFl4bwCsEP687pcb4Tlb11BVV8/s1600/Slide15.JPG"
+    ],
+    "snippet": "Image' data-version='1' id='Image9'> Collection"
+  },
+  {
+    "type": "Image",
+    "id": "Image8",
+    "title": "After 10/12 ?",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "https://puran1982.files.wordpress.com/2013/02/karkirdi.pdf",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhljk9Ylh_RxovXNwuVujc71MmDWE0Qmv1efNFkRlKp2_ibO8FM1r-p1z_09J4cCfpt_zvfHauCjhJakcGQO15n_KJnYPO1w-mX6QoQWAUNxIbg5Gpzomd4fj7CJFlNSvOJeQsmciDjlWId/s1600/Slide28.JPG"
+    ],
+    "snippet": "Image' data-version='1' id='Image8'> After 10/12 ?"
+  },
+  {
+    "type": "Image",
+    "id": "Image7",
+    "title": "Download",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://www.filehippo.com/",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyVP_dyxSPshL5FPOwXLailVPeA2kqVRZAniG0oNTWg27LbjUJauwF0fHevC32_P6CkP2GvJLEjOcJiH_6R2-Ky_mBEdJMzP5R0SvvKpo3WkKCQj-MBHqiVTFtgnJ0JH5Gi9A4CfBpB3N3/s1600/Slide14.JPG"
+    ],
+    "snippet": "Image' data-version='1' id='Image7'> Download"
+  },
+  {
+    "type": "Image",
+    "id": "Image6",
+    "title": "Collection",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "https://drive.google.com/drive/folders/1ZxiQfrfKYqSESb5K6rnhiVsvDgfxenKe?usp=sharing",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghbNSK31nwyvg79NiDJhWu9s5djFMwLWszjt2zO3b3UmmB-njfgsl8dpGV8UHErzzNclsKdcmMzu7-3h47brebyqOB-dI5zG3J595m1i81oQT-HMJe7CK3PnzjXAwGeNJ_bB35xmQ0KbzT/s136/Slide10.JPG"
+    ],
+    "snippet": "Image' data-version='1' id='Image6'> Collection"
+  },
+  {
+    "type": "Image",
+    "id": "Image5",
+    "title": "Collection",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://puran1982.files.wordpress.com/2013/02/rudhiprayog-kahevat.pdf",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsjI4oT5NqheqB39uRq3ZjUkdqjI8VPPwP4P5gUY5f16ZE8SVQwPVhvAdv0RAssSzWdG9qhut5m3Ba7AJK177XqvcdqYHsxKBF2Gj-dS44SnkczMnq67g1J8jDJtewgKYQnaF-AuNOgT05/s1600/Slide7.JPG"
+    ],
+    "snippet": "Image' data-version='1' id='Image5'> Collection"
+  },
+  {
+    "type": "Image",
+    "id": "Image4",
+    "title": "Concept",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://puran1982.files.wordpress.com/2013/02/echo-club-modyul.pdf",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKX5pXz5Oz4C0Af_ObfTkybyZMOuB8uTje7bxzQqisoNO5H7pSlgknP8Iq8P78gPQzluNB261v7n6qt7a1bGYouTJmGMGHxNlOFhZJNR9zClLtz0D2wvxmxBRSJcOYWC-B_lFNAQrf8UiA/s1600/Slide6.JPG"
+    ],
+    "snippet": "Image' data-version='1' id='Image4'> Concept"
+  },
+  {
+    "type": "HTML",
+    "id": "HTML9",
+    "title": "",
+    "linksCount": 2,
+    "links": [
+      {
+        "href": "https://tenor.com/view/thanks-thanks-alot-thanks-a-lot-thanks-so-much-thank-you-gif-14580681502774806591",
+        "text": "Thanks Thanks Alot Sticker"
+      },
+      {
+        "href": "https://tenor.com/search/thanks-stickers",
+        "text": "Thanks Stickers"
+      }
+    ],
+    "imgs": [],
+    "snippet": "HTML' data-version='1' id='HTML9'> Thanks Thanks Alot Sticker from Thanks Stickers"
+  },
+  {
+    "type": "Wikipedia",
+    "id": "Wikipedia1",
+    "title": "શબ્દ લખો અને જાણકારી મેળવો",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "https://wikipedia.org/wiki/",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://resources.blogblog.com/img/widgets/icon_wikipedia_w.png"
+    ],
+    "snippet": "Wikipedia' data-version='1' id='Wikipedia1'> શબ્દ લખો અને જાણકારી મેળવો Search results"
+  },
+  {
+    "type": "HTML",
+    "id": "HTML8",
+    "title": "Time Now",
+    "linksCount": 0,
+    "links": [],
+    "imgs": [],
+    "snippet": "HTML' data-version='1' id='HTML8'> Time Now"
+  },
+  {
+    "type": "Stats",
+    "id": "Stats1",
+    "title": "કુલ મુલાકાતીઓ",
+    "linksCount": 0,
+    "links": [],
+    "imgs": [],
+    "snippet": "Stats' data-version='1' id='Stats1'> કુલ મુલાકાતીઓ"
+  },
+  {
+    "type": "HTML",
+    "id": "HTML3",
+    "title": "હાલ કેટલા લોકો બ્લોગ જોઇ રહ્યા છે?",
+    "linksCount": 0,
+    "links": [],
+    "imgs": [],
+    "snippet": "HTML' data-version='1' id='HTML3'> હાલ કેટલા લોકો બ્લોગ જોઇ રહ્યા છે?"
+  },
+  {
+    "type": "Image",
+    "id": "Image38",
+    "title": "વિજ્ઞાન અને ગણિતના રમકડા બનાવો",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://www.arvindguptatoys.com/films.html",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEsb3YvKxPvtU5ScQnjTVv2sEea4f5yBUh90DX0UFZEaN8GuH6MMjZ-nqL1hwun-ZAPYmSLvrWkOyq8WkYVDSVkDMC63Mw9CvqbLIw8YdcTb73AhSS6dcLCZZ1xcA1QCgl9rvuR043Ei3e/s1600-r/sci+%2526+maths+toys.jpg"
+    ],
+    "snippet": "Image' data-version='1' id='Image38'> વિજ્ઞાન અને ગણિતના રમકડા બનાવો"
+  },
+  {
+    "type": "Image",
+    "id": "Image28",
+    "title": "માધ્યમિક શિક્ષણ બોર્ડ",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://www.gseb.org",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzb2sUGvV0GO4LYobXwVXZTlQ9MMH6eaEUfsf4LGDNzqBbbeBddLySMPpU_TcJ9cJjAYpZMmydCgHCPnoPzMFBbPIxQIgtziDxzIUklWYSmM9SIYoXLsS9zo4mLILNyvlhyphenhyphenYbCgloJB7KM/s1600-r/gseb.gif"
+    ],
+    "snippet": "Image' data-version='1' id='Image28'> માધ્યમિક શિક્ષણ બોર્ડ"
+  },
+  {
+    "type": "Image",
+    "id": "Image10",
+    "title": "ભાગવત ગીતા",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "https://drive.google.com/file/d/1bOylvDUzifnYu4L70KxvFQx3smCGMcXn/view?usp=sharing",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxHivju_iVN4wk7RavOdnFecNCsBU_vBioPlNAAT1vKpAFHGbWUFZrxf_vBlqRXZXk3SeUB6RCrVFOvnOcBwPDYfgsGgmhWnKrduMam0Fug0btxu8ffXZ0_KZWycGVgIEIlM9l4Y6g_NlK/s1600/bhagvat+geeta.jpg"
+    ],
+    "snippet": "Image' data-version='1' id='Image10'> ભાગવત ગીતા"
+  },
+  {
+    "type": "LinkList",
+    "id": "LinkList1",
+    "title": "ઉપયોગી વેબસાઇટ",
+    "linksCount": 68,
+    "links": [
+      {
+        "href": "https://drive.google.com/file/d/1-rpCZQ4KqvH7JewT-wMnH0MlsRRDZWJn/view?usp=sharing",
+        "text": "જૂની ફિલ્મો માણો"
+      },
+      {
+        "href": "https://drive.google.com/file/d/19FaJ3qnHyAZMF9I-n0aeK-3G5aTxhFlA/view?usp=sharing",
+        "text": "સદાબહાર ગીતો અને ફિલ્મો"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1weFN39t9BTJum-8EMJIYKj-2a87PsJZ1/view?usp=sharing",
+        "text": "બિન અનામત આયોગ માહિતી પુસ્તિકા"
+      },
+      {
+        "href": "http://www.bhattalpesh.com/p/circulars.html",
+        "text": "પરીપત્રો-ભટ્ટ અલ્પેશ"
+      },
+      {
+        "href": "https://aakashportal.com/saurashtra-ni-rasdhar-book-free-download",
+        "text": "સૌરાષ્ટ્ર ની રસધાર"
+      },
+      {
+        "href": "http://gujaratinataks.blogspot.com/",
+        "text": "ગુજરાતી નાટક-મૂવી-ગઝલ"
+      },
+      {
+        "href": "https://mukeshmerai.blogspot.com/2011/03/educational-youtube-channels.html?m=1",
+        "text": "મુકેશ મેરાઈ બ્લોગ"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1AtHDaVJ-mQVsmC5GGMkpph6Tkk9IwWIj/view?usp=sharing",
+        "text": "આરતી -સ્તુતિ-ગરબા"
+      },
+      {
+        "href": "http://www.shreesaraswat.com/our-president.php",
+        "text": "ગુજરાત રાજ્ય આચાર્ય સંઘ"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1nx8UvOpGbAxb4-FhLDT0ytGrXAlz2iJg/view?usp=sharing",
+        "text": "તબીબી સારવાર ના નિયમ"
+      },
+      {
+        "href": "https://drive.google.com/file/d/13uydw8Zr0o5q5hc8tgDyU9Nkw59_9f8D/view?usp=sharing",
+        "text": "વિડીયો લાયબ્રેરી (પુરણ ગોન્ડલિયા)"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1QIHjDsEonqce8YaGLQTwdC9lMSIT0Xr8/view?usp=sharing",
+        "text": "યુ ટ્યુબ ટેકનીકલ વિડીયો"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1HEvNCfx_0Q7Lm61UyHxtlDPe6ux5ZERd/view?usp=sharing",
+        "text": "શૈક્ષણિક યુ ટ્યુબ ચેનલ"
+      },
+      {
+        "href": "https://drive.google.com/file/d/14CYNlUcIFxUZMXfqOp7-J-AeLhtmd1cZ/view?usp=sharing",
+        "text": "લગ્નના આયોજનની ફાઈલ"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1Wleu-chECd8z_JTGMEsnvKBWhbY2yjdr/view?usp=sharing",
+        "text": "ભારતભર નાં ગુજરાતી સમાજની યાદી-સંપર્ક નંબર"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1SOPcY6S-2ugE4JX-5NGemRC_JW-jXVQw/view?usp=sharing",
+        "text": "આપની જાતે વેબસાઈટ બનાવો"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1xhsyteQ3qIHISq0q-RArXxYl5jBboFfS/view?usp=sharing",
+        "text": "ધોરણ ૯ થી ૧૨ ની શાળાકીય-બોર્ડ ની પરીક્ષાના પ્રશ્નપત્ર પરિરૂપ-બ્લુ પ્રિન્ટ"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1iEKgUvYcMv0OdlKhi1sN9JCrLBh_HLAX/view?usp=sharing",
+        "text": "GeM 3/2/21 લેટેસ્ટ પત્ર"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1aEgimakyRpCNHvt9qmdHliUVdCIB_DGv/view?usp=sharing",
+        "text": "GeM ખરીદી"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1sShiPLfbfQm53eiL5GNx-AwU_aFjFrPn/view?usp=sharing",
+        "text": "GeM ખરીદી વિહંગાવલોકન"
+      },
+      {
+        "href": "https://drive.google.com/open?id=1V4yCVVHiKxo9K4E6jv-WQPJe4vJPom4S",
+        "text": "GeM ખરીદી અંગે પરિપત્ર"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1X6iAZhSzACUVmohvmggEAZ8q3CH5RyOi/view?usp=sharing",
+        "text": "ઘર ઉપચાર -ડોશીમાનું વૈદું"
+      },
+      {
+        "href": "http://ndl.iitkgp.ac.in/",
+        "text": "ડીજીટલ લાયબ્રેરી"
+      },
+      {
+        "href": "//www.youtube.com/user/vasantteraiya",
+        "text": "શ્રી વસંત તેરૈયા સર ના લાજવાબ વિડીયો"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1-VTNV48FlyZm7J3FIaAQK-_YDMEg3tIN/view?usp=sharing",
+        "text": "ગુજરાતી લોકગીતો"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1e6ihLTe6k0SKG_4zKekax5FSJWmHZLuV/view?usp=sharing",
+        "text": "આપણા સાહિત્યકારો"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1MG9JaC3h5jL798rynFxDekfzSZTIpOWN/view?usp=sharing",
+        "text": "આપણા વૈજ્ઞાનિકો"
+      },
+      {
+        "href": "https://drive.google.com/file/d/19r7scaUuGSCUjBsYXMS9FTls-uX2qDWw/view?usp=sharing",
+        "text": "ગુજરાત સરકાર ના ગેઝેટ મા નામ અટક સુધારો"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1RqorURJW14I0htyiDpFGHKWGOyMZAnoS/view?usp=sharing",
+        "text": "વિજ્ઞાન પંજરી"
+      },
+      {
+        "href": "https://sarvatragnanm.blogspot.com/",
+        "text": "શ્રી કલ્પેશ ચોટલીયા નો બ્લોગ"
+      },
+      {
+        "href": "http://www.baldevpari.com",
+        "text": "શૈક્ષણિક જ્ઞાન સમુદ્ર શ્રી બલદેવ પરી"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1aUOIihurHy53N95_554jw_nPGOfeUpeF/view?usp=sharing",
+        "text": "E-Guide ધોરણ ૧૦ ગણિત"
+      },
+      {
+        "href": "https://www.science-animations.com/",
+        "text": "વિજ્ઞાન-ગણિત એનિમેશન ગેમ"
+      },
+      {
+        "href": "http://jivanshaili.in/calc/calorie.php",
+        "text": "કસરતની કેલેરી ગણો"
+      },
+      {
+        "href": "http://jivanshaili.in/calc/waist.php",
+        "text": "કમરનો ઘેરાવો જાણો"
+      },
+      {
+        "href": "http://jivanshaili.in/calc/weight.php",
+        "text": "આદર્શ વજન કેલક્યુલેટર"
+      },
+      {
+        "href": "http://jivanshaili.in/download/",
+        "text": "રોગો અને તેના ઉપચાર"
+      },
+      {
+        "href": "http://www.dropbox.com/s/9gzhzr2z6bvcmvf/vm200114.pdf%20%E0%AA%B5%E0%AB%87%E0%AA%A6%E0%AA%BF%E0%AA%95%20%E0%AA%97%E0%AA%A3%E0%AA%BF%E0%AA%A4.pdf?dl=0",
+        "text": "વૈદિક ગણિત"
+      },
+      {
+        "href": "http://drive.google.com/file/d/0B4weu9SgJeV3YUNLX1Awek96OWM/view?usp=sharing",
+        "text": "ગુજરાત સરકારના જુદા-જુદા વિભાગોની વેબસાઇટ"
+      },
+      {
+        "href": "http://www.passportindia.gov.in/AppOnlineProject/welcomeLink",
+        "text": "પાસપોર્ટ કચેરી"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1RFQivImLf5qDLF7Oz5WJop4cZekzYXzQ/view?usp=sharing",
+        "text": "પ્રાથમિક શાળાને ઉપયોગી પરીપત્રો"
+      },
+      {
+        "href": "https://drive.google.com/file/d/1wEHEHWHSaDzBjNKUR8WJCplA5tkdCVSq/view?usp=sharing",
+        "text": "પરિપત્ર કલેક્શન-1"
+      },
+      {
+        "href": "http://educationgujarat.com/paripatr.php",
+        "text": "લેટેસ્ટ પરિપત્રો માધ્યમિક"
+      },
+      {
+        "href": "http://nayandeesa.com/Filelist.aspx?id=Circulars",
+        "text": "પરીપત્રો-નયન ડીસા"
+      },
+      {
+        "href": "http://www.gujarat-education.gov.in/education/e-citizen/government-resolutions/new-gr/madhyamik-shikshan.htm",
+        "text": "પરીપત્રો - માધ્યમિક"
+      },
+      {
+        "href": "http://gad.gujarat.gov.in/personnel/Default.aspx?id=204&lg=eng&",
+        "text": "ગુજરાત સરકારના પરીપત્રો"
+      },
+      {
+        "href": "https://thanganat.com",
+        "text": "ગુજરાતી ગીતો"
+      },
+      {
+        "href": "http://pragna-gujarati.blogspot.in",
+        "text": "ગુજરાતી કાવ્ય-ગઝલ રચનાઓનો રસથાળ"
+      },
+      {
+        "href": "http://www.gujaratindia.com/about-gujarat/history-1-guj.htm",
+        "text": "આપણા ગુજરાતને જાણો"
+      },
+      {
+        "href": "http://www.tahuko.com",
+        "text": "ગુજરાતી સુગમ સંગીત"
+      }
+    ],
+    "imgs": [],
+    "snippet": "LinkList' data-version='1' id='LinkList1'> ઉપયોગી વેબસાઇટ જૂની ફિલ્મો માણો સદાબહાર ગીતો અને ફિલ્મો બિન અનામત આયોગ માહિતી પુસ્તિકા પરીપત્રો-ભટ્ટ અલ્પેશ સૌરાષ્ટ્ર ની રસધાર ગુજરાતી નાટક-મૂવી-ગઝલ મુકેશ મેરાઈ બ્લોગ આરતી -સ્તુતિ-ગરબા ગુજરાત રાજ્ય આચાર્ય સં"
+  },
+  {
+    "type": "HTML",
+    "id": "HTML2",
+    "title": "મુલાકાતી રજિસ્ટર",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://feedjit.com/",
+        "text": "Live Traffic Stats"
+      }
+    ],
+    "imgs": [],
+    "snippet": "HTML' data-version='1' id='HTML2'> મુલાકાતી રજિસ્ટર Live Traffic Stats"
+  },
+  {
+    "type": "BlogArchive",
+    "id": "BlogArchive1",
+    "title": "Post Regester",
+    "linksCount": 44,
+    "links": [
+      {
+        "href": "https://atuljadav.blogspot.com/2026/11/",
+        "text": "Nov 2026"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2026/06/",
+        "text": "Jun 2026"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2026/03/",
+        "text": "Mar 2026"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2026/02/",
+        "text": "Feb 2026"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2025/12/",
+        "text": "Dec 2025"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2025/08/",
+        "text": "Aug 2025"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2025/07/",
+        "text": "Jul 2025"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2025/05/",
+        "text": "May 2025"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2025/04/",
+        "text": "Apr 2025"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2024/12/",
+        "text": "Dec 2024"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2024/10/",
+        "text": "Oct 2024"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2024/09/",
+        "text": "Sep 2024"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2024/06/",
+        "text": "Jun 2024"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2024/04/",
+        "text": "Apr 2024"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2024/02/",
+        "text": "Feb 2024"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2024/01/",
+        "text": "Jan 2024"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2022/11/",
+        "text": "Nov 2022"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2022/09/",
+        "text": "Sep 2022"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2022/07/",
+        "text": "Jul 2022"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2022/03/",
+        "text": "Mar 2022"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2022/02/",
+        "text": "Feb 2022"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2021/11/",
+        "text": "Nov 2021"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2021/10/",
+        "text": "Oct 2021"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2021/06/",
+        "text": "Jun 2021"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2021/03/",
+        "text": "Mar 2021"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2020/11/",
+        "text": "Nov 2020"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2020/10/",
+        "text": "Oct 2020"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2020/09/",
+        "text": "Sep 2020"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2020/08/",
+        "text": "Aug 2020"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2020/07/",
+        "text": "Jul 2020"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2020/06/",
+        "text": "Jun 2020"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2020/05/",
+        "text": "May 2020"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2020/04/",
+        "text": "Apr 2020"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2020/01/",
+        "text": "Jan 2020"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2015/11/",
+        "text": "Nov 2015"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2015/10/",
+        "text": "Oct 2015"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2015/09/",
+        "text": "Sep 2015"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2015/07/",
+        "text": "Jul 2015"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2015/06/",
+        "text": "Jun 2015"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2015/04/",
+        "text": "Apr 2015"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2015/03/",
+        "text": "Mar 2015"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2015/01/",
+        "text": "Jan 2015"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2014/10/",
+        "text": "Oct 2014"
+      },
+      {
+        "href": "https://atuljadav.blogspot.com/2014/09/",
+        "text": "Sep 2014"
+      }
+    ],
+    "imgs": [],
+    "snippet": "BlogArchive' data-version='1' id='BlogArchive1'> Post Regester Nov 2026 (1) Jun 2026 (4) Mar 2026 (1) Feb 2026 (1) Dec 2025 (1) Aug 2025 (3) Jul 2025 (2) May 2025 (1) Apr 2025 (7) Dec 2024 (1) Oct 2024 (2) Sep 2024 (2) Jun 2024 (1) Apr 2024 (4) Feb 2"
+  },
+  {
+    "type": "HTML",
+    "id": "HTML4",
+    "title": "સ્વસ્થ ભારત - તંદુરસ્ત ભારત",
+    "linksCount": 0,
+    "links": [],
+    "imgs": [],
+    "snippet": "HTML' data-version='1' id='HTML4'> સ્વસ્થ ભારત - તંદુરસ્ત ભારત ચાલો સ્વસ્થ ભારત નું નિર્માણ કરીએ.બાળકોના ભવિષ્યનું નિર્માણ કરીએ"
+  },
+  {
+    "type": "HTML",
+    "id": "HTML5",
+    "title": "B",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "#",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgs7tOudZfTgjLHawj0RlX2i-tlUPBBCIE0iSjZxdHuxpUUoHw80CV7KjTOBEkaOzDvro4O9sXIfF7LkE4RlzzYeUh7ZGcGSiYfUD-xqLkgp9gg9lXDvz0BxuGpvzN_-fqaX5y0OLV_CPg/s1600/back+to+top.png "
+    ],
+    "snippet": "HTML' data-version='1' id='HTML5'> B"
+  },
+  {
+    "type": "HTML",
+    "id": "HTML6",
+    "title": "function",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "http://tips-hindi.blogspot.com/2008/08/blog-post_29.html",
+        "text": ""
+      }
+    ],
+    "imgs": [
+      "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uz3sBDKuvy93CvSMc5ZHs3mXZqlV-X35hDqa2KDaB8VtINuGuohbEBjvjx4rJj8FBK3u0cInNsYS6057SZSttOMaWPfXamiDu2ZqwrG_fAY9M8=s0-d"
+    ],
+    "snippet": "HTML' data-version='1' id='HTML6'> function"
+  },
+  {
+    "type": "Attribution",
+    "id": "Attribution1",
+    "title": "",
+    "linksCount": 1,
+    "links": [
+      {
+        "href": "https://www.blogger.com",
+        "text": "Blogger"
+      }
+    ],
+    "imgs": [],
+    "snippet": "Attribution' data-version='1' id='Attribution1'> Awesome Inc. theme. Powered by Blogger . window['__wavt'] = 'AOHn_-01bzjHUN8AwnX33nX1SRXj:1796628668947';_WidgetManager._Init('//www.blogger.com/rearrange?blogID\\x3d1433393626284773444','//atuljadav.bl"
+  }
+]
